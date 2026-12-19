@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: radial-gradient(circle at 15% 10%, rgba(16, 185, 129, 0.08), transparent 36%),
+      radial-gradient(circle at 85% 20%, rgba(249, 115, 22, 0.07), transparent 32%),
+      radial-gradient(circle at 50% 80%, rgba(56, 189, 248, 0.06), transparent 45%),
+      #060d1f;
+    color: #f1f5f9;
+    overflow-x: hidden;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+}
+
+.glass-card {
+  background: linear-gradient(145deg, rgba(15, 28, 56, 0.78), rgba(8, 17, 38, 0.88));
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  box-shadow: 0 12px 36px -12px rgba(2, 6, 23, 0.75);
+}
+
+.glass-card-subtle {
+  background: rgba(12, 23, 48, 0.62);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+/* Custom scientific range slider styling */
+input[type='range'].eco-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: rgba(30, 41, 59, 0.9);
+  outline: none;
+  cursor: pointer;
+}
+
+input[type='range'].eco-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #10b981;
+  border: 2px solid #ecfdf5;
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.55);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type='range'].eco-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+input[type='range'].eco-slider.slider-orange::-webkit-slider-thumb {
+  background: #f97316;
+  border-color: #fff7ed;
+  box-shadow: 0 0 10px rgba(249, 115, 22, 0.55);
+}
+
+input[type='range'].eco-slider.slider-amber::-webkit-slider-thumb {
+  background: #f59e0b;
+  border-color: #fffbeb;
+  box-shadow: 0 0 10px rgba(245, 158, 11, 0.55);
+}
+
+input[type='range'].eco-slider.slider-sky::-webkit-slider-thumb {
+  background: #38bdf8;
+  border-color: #f0f9ff;
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.55);
+}
+
+input[type='range'].eco-slider.slider-slate::-webkit-slider-thumb {
+  background: #94a3b8;
+  border-color: #f8fafc;
+  box-shadow: 0 0 8px rgba(148, 163, 184, 0.45);
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes hopGentle {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-9px) rotate(-2deg);
+  }
+}
+
+@keyframes prowlGentle {
+  0%, 100% {
+    transform: translateX(0px) translateY(0px);
+  }
+  50% {
+    transform: translateX(6px) translateY(-4px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5s ease-in-out infinite;
+}
+
+.animate-hop-gentle {
+  animation: hopGentle 3.2s ease-in-out infinite;
+}
+
+.animate-prowl-gentle {
+  animation: prowlGentle 4s ease-in-out infinite;
+}
