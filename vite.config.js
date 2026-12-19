@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: '/eco-sim-predator-prey-simulator/',
+  base: process.env.GITHUB_ACTIONS ? '/eco-sim-predator-prey-simulator/' : '/',
   build: {
     outDir: 'dist',
     sourcemap: false,
