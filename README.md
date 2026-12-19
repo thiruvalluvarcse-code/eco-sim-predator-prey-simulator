@@ -80,3 +80,14 @@ npm run preview
    - **Build Command**: `npm run build`
    - **Output Directory**: `dist`
 4. Click **Deploy** — no backend or environment variables are required.
+
+## Deploying to GitHub Pages
+
+The GitHub Actions workflow builds the Vite app and deploys the generated `dist` directory
+whenever changes are pushed to `main` (or when manually triggered).
+
+1. In the repository, open **Settings → Pages**.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Push a change to `main`, or run the **Deploy to GitHub Pages** workflow from the **Actions** tab.
+4. Wait for the workflow's deploy job to finish successfully. The site is published at
+   `https://thiruvalluvarcse-code.github.io/eco-sim-predator-prey-simulator/`.
